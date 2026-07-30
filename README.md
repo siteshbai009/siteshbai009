@@ -24,9 +24,9 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/your-linkedin"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
-<a href="https://github.com/yourusername"><img src="https://skillicons.dev/icons?i=github"/></a>
-<a href="mailto:your-email@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
+<a href="https://linkedin.com/in/siteshbai"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
+<a href="https://github.com/siteshbai009"><img src="https://skillicons.dev/icons?i=github"/></a>
+<a href="siteshbai9975@gmai.com"><img src="https://skillicons.dev/icons?i=gmail"/></a>
 </p>
 
 ---
@@ -62,9 +62,9 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=siteshbai009&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siteshbai009&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -74,7 +74,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=siteshbai009&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -84,7 +84,7 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=siteshbai009&theme=tokyonight&no-frame=true&column=7"/>
 
 </p>
 
@@ -94,7 +94,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=siteshbai009&theme=tokyo-night"/>
 
 </p>
 
@@ -104,19 +104,7 @@
 
 <p align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# ☕ Support Me
-
-<p align="center">
-
-<a href="https://buymeacoffee.com/yourname">
-<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/>
-</a>
+<img src="https://raw.githubusercontent.com/siteshbai009/siteshbai009E/output/github-contribution-grid-snake.svg"/>
 
 </p>
 
@@ -124,7 +112,7 @@
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=siteshbai009&label=Profile+Views&color=0e75b6&style=flat"/>
 
 </p>
 
