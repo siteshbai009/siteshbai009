@@ -58,21 +58,6 @@
 > React Native App Managing rivance ,Staff App And A Admin Dashbord
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=siteshbai009&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=siteshbai009&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siteshbai009&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
----
-
 # 🔥 GitHub Streak
 
 <p align="center">
