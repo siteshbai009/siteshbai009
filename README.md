@@ -80,15 +80,6 @@
 
 ---
 
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=siteshbai009&theme=tokyonight&no-frame=true&column=7"/>
-
-</p>
-
----
 
 # 📈 Contribution Graph
 
@@ -99,14 +90,6 @@
 </p>
 
 ---
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/siteshbai009/siteshbai009E/output/github-contribution-grid-snake.svg"/>
-
-</p>
 
 ---
 
